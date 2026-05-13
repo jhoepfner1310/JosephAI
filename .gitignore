@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Git metadata from accidentally nested repos
+.git/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Dependency folders
+node_modules/
+vendor/
+
+# Build and cache output
+dist/
+build/
+.cache/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
